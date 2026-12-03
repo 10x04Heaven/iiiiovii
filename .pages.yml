@@ -1,0 +1,30 @@
+content:
+  - name: plots
+    label: 보석꽃 작품 관리
+    type: file
+    path: data/plots.json
+    fields:
+      - name: plots
+        label: 작품 목록
+        type: object
+        list: true
+        fields:
+          - {name: title, label: 작품 제목, type: string, required: true}
+          - {name: description, label: 상세 설명, type: text, required: true}
+          - {name: tags, label: 해시태그 (공백으로 구분), type: string}
+          - {name: url, label: 플롯 링크, type: string, required: true}
+          - name: flower
+            label: 꽃 종류
+            type: select
+            options:
+              values: [장미, 백합, 벚꽃, 동백, 달리아, 연꽃, 수국, 아이리스, 해바라기]
+          - name: gem
+            label: 보석 종류
+            type: select
+            options:
+              values: [루비, 다이아몬드, 사파이어, 자수정, 핑크 사파이어, 시트린, 에메랄드, 오닉스, 오팔]
+          - name: metal
+            label: 금속 색상
+            type: select
+            options:
+              values: [골드, 실버, 로즈골드]
